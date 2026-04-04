@@ -5,6 +5,7 @@ import ServiziSection from "@/components/ServiziSection";
 import GalleriaSection from "@/components/GalleriaSection";
 import ContattiSection from "@/components/ContattiSection";
 import Footer from "@/components/Footer";
+import WhatsAppFloat from "@/components/WhatsAppFloat";
 import { useEffect } from "react";
 
 const Index = () => {
