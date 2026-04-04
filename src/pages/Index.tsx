@@ -24,6 +24,7 @@ const Index = () => {
         <ContattiSection />
       </main>
       <Footer />
+      <WhatsAppFloat />
     </>
   );
 };
