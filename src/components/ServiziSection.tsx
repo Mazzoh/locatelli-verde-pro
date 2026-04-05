@@ -89,18 +89,26 @@ const ServiziSection = () => {
                     <ChevronDown className="h-5 w-5 text-muted-foreground" />
                   )}
                 </button>
-                {isOpen && (
-                  <div className="px-5 pb-5 pt-0">
-                    <ul className="space-y-2 ml-14">
-                      {cat.items.map((item) => (
-                        <li key={item} className="flex items-start gap-2 text-sm text-muted-foreground">
-                          <span className="w-1.5 h-1.5 rounded-full bg-primary mt-1.5 shrink-0" />
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
+                <div
+                  className="grid transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
+                  style={{
+                    gridTemplateRows: isOpen ? "1fr" : "0fr",
+                    opacity: isOpen ? 1 : 0,
+                  }}
+                >
+                  <div className="overflow-hidden">
+                    <div className="px-5 pb-5 pt-2">
+                      <ul className="space-y-2 ml-14">
+                        {cat.items.map((item) => (
+                          <li key={item} className="flex items-start gap-2 text-sm text-muted-foreground">
+                            <span className="w-1.5 h-1.5 rounded-full bg-primary mt-1.5 shrink-0" />
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
                   </div>
-                )}
+                </div>
               </div>
             );
           })}
