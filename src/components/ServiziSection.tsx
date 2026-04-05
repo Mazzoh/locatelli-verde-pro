@@ -58,7 +58,7 @@ const categories = [
 ];
 
 const ServiziSection = () => {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
   const ref = useScrollAnimation();
 
   return (
