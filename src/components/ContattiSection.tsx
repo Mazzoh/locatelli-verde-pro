@@ -12,7 +12,7 @@ const ContattiSection = () => {
           Richiedi un preventivo gratuito o contattami per qualsiasi informazione.
         </p>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
+        <div className="flex flex-col sm:flex-row justify-center items-stretch gap-6 max-w-3xl mx-auto">
           {[
             {
               icon: Phone,
@@ -38,13 +38,8 @@ const ContattiSection = () => {
                 </a>
               ),
             },
-            {
-              icon: MapPin,
-              title: "Zona operativa",
-              content: <p className="text-muted-foreground text-sm">Lombardia e zone limitrofe</p>,
-            },
           ].map((item) => (
-            <div key={item.title} className="flex flex-col items-center text-center gap-3 p-6 rounded-xl bg-card border hover:shadow-md transition-shadow">
+            <div key={item.title} className="flex flex-col items-center text-center gap-3 p-6 rounded-xl bg-card border hover:shadow-md transition-shadow flex-1 min-w-[200px]">
               <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center">
                 <item.icon className="h-5 w-5 text-primary" />
               </div>
