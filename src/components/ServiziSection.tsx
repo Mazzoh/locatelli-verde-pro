@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { TreePine, Home, Building2, Trees, Wrench, ChevronDown, ChevronUp } from "lucide-react";
+import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const categories = [
   {
@@ -58,9 +59,10 @@ const categories = [
 
 const ServiziSection = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const ref = useScrollAnimation();
 
   return (
-    <section id="servizi" className="py-20 bg-background">
+    <section id="servizi" className="py-20 bg-background scroll-fade-up" ref={ref}>
       <div className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-4 text-foreground">I Miei Servizi</h2>
         <div className="w-16 h-1 bg-primary mx-auto mb-4 rounded-full" />

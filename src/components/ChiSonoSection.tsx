@@ -1,4 +1,5 @@
 import { Shield, Leaf, Handshake, CalendarCheck } from "lucide-react";
+import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const values = [
   { icon: Shield, title: "Affidabilità", desc: "Puntualità, serietà e continuità nel rapporto con ogni cliente." },
@@ -8,8 +9,9 @@ const values = [
 ];
 
 const ChiSonoSection = () => {
+  const ref = useScrollAnimation();
   return (
-    <section id="chi-sono" className="py-20 bg-card">
+    <section id="chi-sono" className="py-20 bg-card scroll-fade-up" ref={ref}>
       <div className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-4 text-foreground">Chi Sono</h2>
         <div className="w-16 h-1 bg-primary mx-auto mb-10 rounded-full" />
