@@ -1,4 +1,5 @@
 import { Shield, Leaf, Handshake, CalendarCheck } from "lucide-react";
+import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const values = [
   { icon: Shield, title: "Affidabilità", desc: "Puntualità, serietà e continuità nel rapporto con ogni cliente." },
