@@ -12,57 +12,46 @@ const ContattiSection = () => {
           Richiedi un preventivo gratuito o contattami per qualsiasi informazione.
         </p>
 
-        <div className="flex flex-col items-center gap-6 max-w-md mx-auto">
-          <div className="flex items-center gap-4">
-            <div className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center shrink-0">
-              <Phone className="h-5 w-5 text-primary" />
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
+          {[
+            {
+              icon: Phone,
+              title: "Telefono",
+              content: <a href="tel:+390000000000" className="text-muted-foreground hover:text-primary transition-colors text-sm">+39 000 000 0000</a>,
+            },
+            {
+              icon: Mail,
+              title: "Email",
+              content: <a href="mailto:info@locatelliamedeo.it" className="text-muted-foreground hover:text-primary transition-colors text-sm">info@locatelliamedeo.it</a>,
+            },
+            {
+              icon: MessageCircle,
+              title: "WhatsApp",
+              content: (
+                <a
+                  href={`https://wa.me/390000000000?text=${encodeURIComponent("Buongiorno, vorrei richiedere un preventivo.")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-muted-foreground hover:text-primary transition-colors text-sm"
+                >
+                  Scrivimi su WhatsApp
+                </a>
+              ),
+            },
+            {
+              icon: MapPin,
+              title: "Zona operativa",
+              content: <p className="text-muted-foreground text-sm">Lombardia e zone limitrofe</p>,
+            },
+          ].map((item) => (
+            <div key={item.title} className="flex flex-col items-center text-center gap-3 p-6 rounded-xl bg-card border hover:shadow-md transition-shadow">
+              <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center">
+                <item.icon className="h-5 w-5 text-primary" />
+              </div>
+              <p className="font-semibold text-foreground">{item.title}</p>
+              {item.content}
             </div>
-            <div>
-              <p className="font-semibold text-foreground">Telefono</p>
-              <a href="tel:+390000000000" className="text-muted-foreground hover:text-primary transition-colors text-sm">
-                +39 000 000 0000
-              </a>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <div className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center shrink-0">
-              <Mail className="h-5 w-5 text-primary" />
-            </div>
-            <div>
-              <p className="font-semibold text-foreground">Email</p>
-              <a href="mailto:info@locatelliamedeo.it" className="text-muted-foreground hover:text-primary transition-colors text-sm">
-                info@locatelliamedeo.it
-              </a>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <div className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center shrink-0">
-              <MessageCircle className="h-5 w-5 text-primary" />
-            </div>
-            <div>
-              <p className="font-semibold text-foreground">WhatsApp</p>
-              <a
-                href={`https://wa.me/390000000000?text=${encodeURIComponent("Buongiorno, vorrei richiedere un preventivo.")}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-muted-foreground hover:text-primary transition-colors text-sm"
-              >
-                Scrivimi su WhatsApp
-              </a>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <div className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center shrink-0">
-              <MapPin className="h-5 w-5 text-primary" />
-            </div>
-            <div>
-              <p className="font-semibold text-foreground">Zona operativa</p>
-              <p className="text-muted-foreground text-sm">Lombardia e zone limitrofe</p>
-            </div>
-          </div>
+          ))}
         </div>
       </div>
     </section>
