@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { TreePine, Home, Building2, Trees, Wrench, ChevronDown, ChevronUp } from "lucide-react";
+import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const categories = [
   {
