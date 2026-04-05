@@ -22,6 +22,7 @@ const Index = () => {
         <ChiSonoSection />
         <ServiziSection />
         <GalleriaSection />
+        <TestimonianzeSection />
         <ContattiSection />
       </main>
       <Footer />
