@@ -59,8 +59,10 @@ const categories = [
 
 const ServiziSection = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const ref = useScrollAnimation();
 
   return (
+    <section id="servizi" className="py-20 bg-background scroll-fade-up" ref={ref}>
     <section id="servizi" className="py-20 bg-background">
       <div className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-4 text-foreground">I Miei Servizi</h2>
