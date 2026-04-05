@@ -14,6 +14,8 @@ const filters = ["tutti", "giardini", "potature", "condomini"];
 
 const GalleriaSection = () => {
   const [filter, setFilter] = useState("tutti");
+  const ref = useScrollAnimation();
+
 
   const filtered = filter === "tutti" ? images : images.filter((img) => img.cat === filter);
 
