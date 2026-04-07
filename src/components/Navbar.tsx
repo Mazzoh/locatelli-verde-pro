@@ -7,6 +7,7 @@ const navLinks = [
   { label: "Chi Sono", href: "#chi-sono" },
   { label: "Servizi", href: "#servizi" },
   { label: "Galleria", href: "#galleria" },
+  { label: "Testimonianze", href: "#testimonianze" },
   { label: "Contatti", href: "#contatti" },
 ];
 
