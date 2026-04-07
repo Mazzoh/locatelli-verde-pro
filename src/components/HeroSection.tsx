@@ -15,7 +15,7 @@ const HeroSection = () => {
       className="relative min-h-screen flex items-center justify-center pt-16"
       style={{
         background:
-          "linear-gradient(135deg, hsl(104 55% 20% / 0.92), hsl(104 55% 20% / 0.75)), url('https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1920&q=80') center/cover no-repeat",
+          "linear-gradient(135deg, hsl(104 55% 20% / 0.92), hsl(104 55% 20% / 0.75)), url('https://images.unsplash.com/photo-1592150621744-aca64f48394a?w=1920&q=80') center/cover no-repeat",
       }}
     >
       <div className="container mx-auto px-4 text-center py-20">
