@@ -2,12 +2,12 @@ import { useState } from "react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const images = [
-  { src: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&q=80", alt: "Giardino curato", cat: "giardini" },
-  { src: "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80", alt: "Prato verde", cat: "giardini" },
-  { src: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80", alt: "Siepe potata", cat: "potature" },
-  { src: "https://images.unsplash.com/photo-1598902108854-d1446a05c433?w=600&q=80", alt: "Area condominiale", cat: "condomini" },
-  { src: "https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?w=600&q=80", alt: "Aiuola fiorita", cat: "giardini" },
-  { src: "https://images.unsplash.com/photo-1564429238961-bf8b96dbd28c?w=600&q=80", alt: "Potatura alberi", cat: "potature" },
+  { src: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&q=80", alt: "Giardino curato con prato all'inglese e aiuole fiorite", cat: "giardini" },
+  { src: "https://images.unsplash.com/photo-1592150621744-aca64f48394a?w=600&q=80", alt: "Prato verde rigoglioso e ben tagliato", cat: "giardini" },
+  { src: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80", alt: "Siepe potata con precisione geometrica", cat: "potature" },
+  { src: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80", alt: "Area verde condominiale manutenuta", cat: "condomini" },
+  { src: "https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=600&q=80", alt: "Aiuola fiorita con piante stagionali", cat: "giardini" },
+  { src: "https://images.unsplash.com/photo-1599629954294-14df9ec80b48?w=600&q=80", alt: "Potatura professionale di alberi ad alto fusto", cat: "potature" },
 ];
 
 const filters = ["tutti", "giardini", "potature", "condomini"];
