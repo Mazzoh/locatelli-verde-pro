@@ -1,5 +1,6 @@
 import { Phone, Mail, MessageCircle } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import { CONTACT_EMAIL, CONTACT_PHONE_DISPLAY, getWhatsAppHref } from "@/lib/contact";
 
 const ContattiSection = () => {
   const ref = useScrollAnimation();
@@ -17,19 +18,19 @@ const ContattiSection = () => {
             {
               icon: Phone,
               title: "Telefono",
-              content: <a href="tel:+390000000000" className="text-muted-foreground hover:text-primary transition-colors text-sm">+39 000 000 0000</a>,
+              content: <a href="tel:+390000000000" className="text-muted-foreground hover:text-primary transition-colors text-sm">{CONTACT_PHONE_DISPLAY}</a>,
             },
             {
               icon: Mail,
               title: "Email",
-              content: <a href="mailto:info@locatelliamedeo.it" className="text-muted-foreground hover:text-primary transition-colors text-sm">info@locatelliamedeo.it</a>,
+              content: <a href={`mailto:${CONTACT_EMAIL}`} className="text-muted-foreground hover:text-primary transition-colors text-sm">{CONTACT_EMAIL}</a>,
             },
             {
               icon: MessageCircle,
               title: "WhatsApp",
               content: (
                 <a
-                  href={`https://api.whatsapp.com/send?phone=390000000000&text=${encodeURIComponent("Buongiorno, vorrei richiedere un preventivo.")}`}
+                  href={getWhatsAppHref()}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-primary transition-colors text-sm"

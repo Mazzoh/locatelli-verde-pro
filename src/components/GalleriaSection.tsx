@@ -1,13 +1,15 @@
 import { useState } from "react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import aiuolaFioritaImage from "@/assets/aiuola-fiorita.jpg";
+import potaturaAltoFustoImage from "@/assets/potatura-alto-fusto.jpg";
 
 const images = [
   { src: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&q=80", alt: "Giardino curato con prato all'inglese e aiuole fiorite", cat: "giardini" },
   { src: "https://images.unsplash.com/photo-1592150621744-aca64f48394a?w=600&q=80", alt: "Prato verde rigoglioso e ben tagliato", cat: "giardini" },
   { src: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80", alt: "Siepe potata con precisione geometrica", cat: "potature" },
   { src: "https://images.unsplash.com/photo-1560749003-f4b1e17e2dff?w=600&q=80", alt: "Area verde condominiale ben manutenuta", cat: "condomini" },
-  { src: "https://images.unsplash.com/photo-1490750967868-88aa4f44baee?w=600&q=80", alt: "Aiuola fiorita con piante stagionali", cat: "giardini" },
-  { src: "https://images.unsplash.com/photo-1621460249485-4d9f014fb673?w=600&q=80", alt: "Potatura professionale di alberi ad alto fusto", cat: "potature" },
+  { src: aiuolaFioritaImage, alt: "Aiuola fiorita con piante stagionali", cat: "giardini" },
+  { src: potaturaAltoFustoImage, alt: "Potatura professionale di alberi ad alto fusto", cat: "potature" },
 ];
 
 const filters = ["tutti", "giardini", "potature", "condomini"];
@@ -15,7 +17,6 @@ const filters = ["tutti", "giardini", "potature", "condomini"];
 const GalleriaSection = () => {
   const [filter, setFilter] = useState("tutti");
   const ref = useScrollAnimation();
-
 
   const filtered = filter === "tutti" ? images : images.filter((img) => img.cat === filter);
 
@@ -54,6 +55,8 @@ const GalleriaSection = () => {
                 src={img.src}
                 alt={img.alt}
                 loading="lazy"
+                width={1024}
+                height={768}
                 className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/40 transition-colors flex items-end">
@@ -70,3 +73,4 @@ const GalleriaSection = () => {
 };
 
 export default GalleriaSection;
+
