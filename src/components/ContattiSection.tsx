@@ -29,7 +29,7 @@ const ContattiSection = () => {
               title: "WhatsApp",
               content: (
                 <a
-                  href={`https://api.whatsapp.com/send?phone=390000000000&text=${encodeURIComponent("Buongiorno, vorrei richiedere un preventivo.")}`}
+                  href={`https://wa.me/390000000000?text=${encodeURIComponent("Buongiorno, vorrei richiedere un preventivo.")}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-primary transition-colors text-sm"
