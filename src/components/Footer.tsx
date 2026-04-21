@@ -24,7 +24,6 @@ const Footer = () => {
               <li><a href="#chi-sono" className="hover:text-primary-foreground transition-colors">Chi Sono</a></li>
               <li><a href="#servizi" className="hover:text-primary-foreground transition-colors">Servizi</a></li>
               <li><a href="#galleria" className="hover:text-primary-foreground transition-colors">Galleria</a></li>
-              <li><a href="#testimonianze" className="hover:text-primary-foreground transition-colors">Testimonianze</a></li>
               <li><a href="#contatti" className="hover:text-primary-foreground transition-colors">Contatti</a></li>
             </ul>
           </div>
