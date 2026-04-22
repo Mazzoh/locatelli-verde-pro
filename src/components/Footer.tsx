@@ -31,15 +31,15 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-3">Contatti</h4>
             <ul className="space-y-1 text-sm text-primary-foreground/70">
-              <li>Tel: +39 000 000 0000</li>
-              <li>Email: info@locatelliamedeo.it</li>
+              <li>Tel: +39 347 483 4813</li>
+              <li>Email: viscardaone@gmail.com</li>
               <li>Zona: Lombardia e limitrofe</li>
             </ul>
           </div>
         </div>
 
         <div className="border-t border-primary-foreground/20 mt-8 pt-6 text-center text-sm text-primary-foreground/60">
-          © {new Date().getFullYear()} Locatelli Amedeo — Tutti i diritti riservati
+          Design & Code by Mazzoleni Marco
         </div>
       </div>
     </footer>

@@ -18,7 +18,7 @@ const ContattiSection = () => {
             {
               icon: Phone,
               title: "Telefono",
-              content: <a href="tel:+390000000000" className="text-muted-foreground hover:text-primary transition-colors text-sm">{CONTACT_PHONE_DISPLAY}</a>,
+              content: <a href="tel:+393474834813" className="text-muted-foreground hover:text-primary transition-colors text-sm">{CONTACT_PHONE_DISPLAY}</a>,
             },
             {
               icon: Mail,
