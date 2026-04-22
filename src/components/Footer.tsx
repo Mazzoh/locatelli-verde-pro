@@ -13,7 +13,7 @@ const Footer = () => {
             <p className="text-primary-foreground/70 text-sm">
               Manutentore del Verde — Libero Professionista
               <br />
-              Oltre 20 anni di esperienza in Lombardia.
+              Esperienza pluriennale in Lombardia.
             </p>
           </div>
 
