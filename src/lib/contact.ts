@@ -1,6 +1,6 @@
-export const CONTACT_PHONE_DISPLAY = "+39 000 000 0000";
-export const CONTACT_PHONE_E164 = "390000000000";
-export const CONTACT_EMAIL = "info@locatelliamedeo.it";
+export const CONTACT_PHONE_DISPLAY = "+39 347 483 4813";
+export const CONTACT_PHONE_E164 = "393474834813";
+export const CONTACT_EMAIL = "viscardaone@gmail.com";
 export const WHATSAPP_MESSAGE = "Buongiorno, vorrei richiedere un preventivo.";
 
 export const getWhatsAppHref = () => {
