@@ -18,7 +18,7 @@ const ChiSonoSection = () => {
 
         <div className="max-w-3xl mx-auto mb-14">
           <p className="text-muted-foreground leading-relaxed text-center text-base md:text-lg">
-            Mi chiamo <strong className="text-foreground">Amedeo Locatelli</strong> e da oltre 20 anni mi occupo della cura e manutenzione del verde in Lombardia. 
+            Mi chiamo <strong className="text-foreground">Amedeo Locatelli</strong> e da diversi anni mi occupo della cura e manutenzione del verde in Lombardia. 
             Sono un libero professionista che ha fatto della passione per la natura il proprio mestiere. 
             Ogni giardino, ogni spazio verde, riceve la mia attenzione personale: lavoro con precisione, 
             rispetto dei tempi e un approccio artigianale che garantisce risultati duraturi.
