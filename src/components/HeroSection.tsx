@@ -30,7 +30,7 @@ const HeroSection = () => {
           </span>
         </h1>
         <p className="text-primary-foreground/85 text-lg md:text-xl max-w-2xl mx-auto mb-8">
-          Oltre 20 anni di esperienza nella cura, gestione e valorizzazione di spazi verdi privati e condominiali in tutta la Lombardia.
+          Da diversi anni mi dedico alla cura, gestione e valorizzazione di spazi verdi privati e condominiali in tutta la Lombardia.
         </p>
         <Button size="lg" className="text-base px-10 py-7 font-bold rounded-full bg-background text-primary shadow-[0_8px_30px_-6px_hsl(var(--primary)/0.5)] hover:shadow-[0_12px_40px_-4px_hsl(var(--primary)/0.6)] hover:scale-105 active:scale-100 transition-all duration-300 border-2 border-background/20 hover:bg-background/90" asChild>
           <a href="#contatti">Richiedi un preventivo gratuito</a>
