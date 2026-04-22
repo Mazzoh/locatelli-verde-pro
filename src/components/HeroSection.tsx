@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Award, Clock, Heart, Users } from "lucide-react";
 
 const badges = [
-  { icon: Award, label: "20+ anni di esperienza" },
+  { icon: Award, label: "Esperienza pluriennale" },
   { icon: Clock, label: "Interventi rapidi" },
   { icon: Heart, label: "Cura artigianale" },
   { icon: Users, label: "Privati e aziende" },
