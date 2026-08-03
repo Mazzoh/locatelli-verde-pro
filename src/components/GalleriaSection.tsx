@@ -1,15 +1,14 @@
 import { useState } from "react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import aiuolaFioritaImage from "@/assets/aiuola-fiorita.jpg";
-import potaturaAltoFustoImage from "@/assets/potatura-alto-fusto.jpg";
 
 const images = [
   { src: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&q=80", alt: "Giardino curato con prato all'inglese e aiuole fiorite", cat: "giardini" },
   { src: "https://images.unsplash.com/photo-1592150621744-aca64f48394a?w=600&q=80", alt: "Prato verde rigoglioso e ben tagliato", cat: "giardini" },
   { src: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80", alt: "Siepe potata con precisione geometrica", cat: "potature" },
-  { src: "https://images.unsplash.com/photo-1560749003-f4b1e17e2dff?w=600&q=80", alt: "Area verde condominiale ben manutenuta", cat: "condomini" },
+  { src: "https://images.unsplash.com/photo-1741702799337-d3259be49d64?w=600&q=80", alt: "Area verde condominiale ben manutenuta", cat: "condomini" },
   { src: aiuolaFioritaImage, alt: "Aiuola fiorita con piante stagionali", cat: "giardini" },
-  { src: potaturaAltoFustoImage, alt: "Potatura professionale di alberi ad alto fusto", cat: "potature" },
+  { src: "https://images.unsplash.com/photo-1754322449185-31f56117ed87?w=600&q=80", alt: "Potatura professionale di alberi ad alto fusto", cat: "potature" },
 ];
 
 const filters = ["tutti", "giardini", "potature", "condomini"];
