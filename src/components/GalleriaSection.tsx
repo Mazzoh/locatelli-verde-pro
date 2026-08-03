@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import aiuolaFioritaImage from "@/assets/aiuola-fiorita.jpg";
-import potaturaAltoFustoImage from "@/assets/potatura-alto-fusto.jpg";
 
 const images = [
   { src: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&q=80", alt: "Giardino curato con prato all'inglese e aiuole fiorite", cat: "giardini" },
